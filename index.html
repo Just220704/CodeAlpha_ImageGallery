@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeAlpha Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="title">Image Gallery</h2>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/1015/600/400" onclick="openLightbox(0)">
+    <img src="https://picsum.photos/id/1016/600/400" onclick="openLightbox(1)">
+    <img src="https://picsum.photos/id/1018/600/400" onclick="openLightbox(2)">
+    <img src="https://picsum.photos/id/1020/600/400" onclick="openLightbox(3)">
+    <img src="https://picsum.photos/id/1024/600/400" onclick="openLightbox(4)">
+    <img src="https://picsum.photos/id/1025/600/400" onclick="openLightbox(5)">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <span class="nav prev" onclick="changeImage(-1)">❮</span>
+    <img id="lightbox-img">
+    <span class="nav next" onclick="changeImage(1)">❯</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
